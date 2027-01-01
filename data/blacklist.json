@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2027-01-02 00:16 CST",
+  "source": "https://aibuy.top/risk",
+  "items": [
+    {
+      "id": 64,
+      "title": "LXAI（zl.lingxuapi.com / QQ 646244428）Claude 暗乘 1.70× 假 Token 偷倍率，仅退余额拒退多扣差额",
+      "account": "zl.lingxuapi.com",
+      "accountType": "中转站 / 网站域名",
+      "platform": "中转站 / 独立站",
+      "riskType": "交易风险预警",
+      "amountText": "¥149.75",
+      "date": "2026-12-24",
+      "url": "https://aibuy.top/share/risk/64"
+    },
+    {
+      "id": 63,
+      "title": "QQ 2447728213 打包售卖 11 个所谓“二验”ChatGPT 账号（¥55），大量无换绑资格或已过期且拒不退款",
+      "account": "2447728213",
+      "accountType": "QQ号",
+      "platform": "QQ",
+      "riskType": "交易风险预警",
+      "amountText": "¥55.00",
+      "date": "2026-12-28",
+      "url": "https://aibuy.top/share/risk/63"
+    },
+    {
+      "id": 46,
+      "title": "“郝难人AI / 自动化凯哥”承诺随便退却偷改按次计费，拖延换 Sub2API 后注销拉黑跑路",
+      "account": "zH201__1",
+      "accountType": "微信号",
+      "platform": "微信",
+      "riskType": "中转站跑路 / 关站",
+      "amountText": "¥20",
+      "date": "2026-07-10",
+      "url": "https://aibuy.top/share/risk/46"
+    },
+    {
+      "id": 45,
+      "title": "MaxAI / MaxAPI（ai.max66.xyz / lingzhan.xyz）虚假宣传自部署、涨价拒退、全员禁言且 404 跑路",
+      "account": "ai.max66.xyz",
+      "accountType": "中转站 / 网站域名",
+      "platform": "中转站 / 独立站",
+      "riskType": "中转站跑路 / 关站",
+      "amountText": "¥388",
+      "date": "2026-08-26",
+      "url": "https://aibuy.top/share/risk/45"
+    }
+  ]
+}
