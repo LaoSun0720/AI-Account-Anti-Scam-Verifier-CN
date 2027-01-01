@@ -4,7 +4,7 @@
 
 ## 已核验黑名单（每 12 小时自动同步）
 
-
+<!-- BLACKLIST_START -->
 > 同步时间：`2027-01-02 00:16 CST`（完整证据与投诉入口：[aibuy.top/risk](https://aibuy.top/risk)）
 
 | 编号 | 涉事账号 / 域名 | 风险类型 | 涉及金额 | 摘要 | 详情 |
@@ -13,7 +13,7 @@
 | #63 | `2447728213` | 交易风险预警 | ¥55.00 | QQ 2447728213 打包售卖 11 个所谓“二验”ChatGPT 账号（¥55），大量无换绑资格或已过期且拒不退款 | [证据 ↗](https://aibuy.top/share/risk/63) |
 | #46 | `zH201__1` | 中转站跑路 / 关站 | ¥20 | “郝难人AI / 自动化凯哥”承诺随便退却偷改按次计费，拖延换 Sub2API 后注销拉黑跑路 | [证据 ↗](https://aibuy.top/share/risk/46) |
 | #45 | `ai.max66.xyz` | 中转站跑路 / 关站 | ¥388 | MaxAI / MaxAPI（ai.max66.xyz / lingzhan.xyz）虚假宣传自部署、涨价拒退、全员禁言且 40 | [证据 ↗](https://aibuy.top/share/risk/45) |
-
+<!-- BLACKLIST_END -->
 
 ## 快速使用
 

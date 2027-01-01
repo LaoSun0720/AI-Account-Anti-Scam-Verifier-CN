@@ -55,7 +55,7 @@ def update_readme(data: dict) -> None:
     block = "\n".join(lines)
     new_txt, count = re.subn(
         r"(<!-- BLACKLIST_START -->).*?(<!-- BLACKLIST_END -->)",
-        f"\1\n{block}\n\2",
+        lambda m: f"{m.group(1)}\n{block}\n{m.group(2)}",
         txt,
         flags=re.S,
     )
